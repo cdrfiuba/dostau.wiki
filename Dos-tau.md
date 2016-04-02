@@ -9,14 +9,13 @@ El 3pi está equipado con un procesador AVR de 8 bits, que es apropiado para el 
 
 Este robot se usaría en principio como robot seguir de líneas y posiblemente laberintos, utilizando principalmente la cámara como sensor para la navegación.
 
-![](logo-proyecto.png)
+[[https://raw.github.com/wiki/cdrfiuba/dostau/logo-proyecto.png]]
 
 3pi + Raspberry Pi = 4pi = 2tau :)
 
 Para ordenar mejor la información de este proyecto, la separamos en diferentes páginas.
 
--   Diseño del \[\[Hardware\]\]
--   Instalación \[\[Raspberry Pi\]\]
--   \[\[Procesamiento de Imágenes\]\]
--   \[\[Ideas\]\]
-
+* Diseño del [Hardware]
+* Instalación [Raspberry Pi]
+* [Procesamiento de Imágenes]
+* [Ideas]

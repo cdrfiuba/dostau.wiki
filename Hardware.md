@@ -23,13 +23,11 @@ Otro detalle a tener en cuenta es que necesitamos prender el robot desde la plac
 
 ### Comunicación con el 3pi
 
-El robot expone solamente el puerto USART para comunicarse con una expansión. Lamentablemente esto hace imposible utilizar el \[\[estandarinterop:Estándar de Interoperabilidad del Club\]\] en este proyecto, ya que para eso se necesita I2C.
-
-El micro en el 3pi es en ATmega328P, del cuál PD0 y PD1 son dos lineas del micro abiertas para uso general y están conectadas a su interfaz serie. Estos son los únicos pines que necesitamos conectar para poder comunicar el 3pi con la expansión.
+El robot expone solamente el puerto USART para comunicarse con una expansión. El micro en el 3pi es en ATmega328P, del cuál PD0 y PD1 son dos lineas del micro abiertas para uso general y están conectadas a su interfaz serie. Estos son los únicos pines que necesitamos conectar para poder comunicar el 3pi con la expansión.
 
 ### Conector de expansión
 
-![](conector_expansion.jpg)
+[[https://raw.github.com/wiki/cdrfiuba/dostau/conector_expansion.jpg]]
 
 Información sobre la RaspberryPi
 --------------------------------
@@ -53,17 +51,17 @@ Placa de expansión
 
 La placa de expansión debe:
 
--   Conectar la Raspberry Pi al 3pi mediante los puertos USART (TX, RX, GND)
--   Proveer alimentación tanto para el 3pi como para la rPi.
--   Sujetar adecuadamente la batería, la rPi y una Webcam.
--   Tener un switch de encendido general para el sistema.
+* Conectar la Raspberry Pi al 3pi mediante los puertos USART (TX, RX, GND)
+* Proveer alimentación tanto para el 3pi como para la rPi.
+* Sujetar adecuadamente la batería, la rPi y una Webcam.
+* Tener un switch de encendido general para el sistema.
 
 Así mismo podría agregar:
 
--   Acelerómetro, giróscopo.
--   Sensores de proximidad.
--   Leds indicadores para hacer un display POV mientras gira.
--   Botones de usuario.
+* Acelerómetro, giróscopo.
+* Sensores de proximidad.
+* Leds indicadores para hacer un display POV mientras gira.
+* Botones de usuario.
 
 Consideraciones a tener en cuenta para prender el 3pi:
 Se puede mantener en corto? Se puede hacer con un transistor? Se puede hacer con el raspberry pi?
@@ -94,7 +92,7 @@ Conversor de tensión
 --------------------
 
 La rPi trabaja con lógica de 0V a 3.3V (y los pines de I/O no están protegidos), mientras que el 3pi trabaja de 0 a 5V. Por esto se debe agregar un adaptador de tensión entre ambos.
-El modelo elegido es el TXB0801. Al conectarlo hay que tener en cuenta que 1.1V≤VCCA≤3.6V,VCCA≤VCCB y 1.65V≤VCCB≤5.5V
+El modelo elegido es el TXB0801. Al conectarlo hay que tener en cuenta que `1.1V≤VCCA≤3.6V`,`VCCA≤VCCB` y `1.65V≤VCCB≤5.5V`
 
 Links
 -----
@@ -106,3 +104,15 @@ Sensores de distancia
 ---------------------
 
 Para poder ver si nos vamos a chocar con algo, incluimos 4 sensores de ultrasonido. HC-SR04. En este wiki está adjuntado la hoja de datos.
+
+## Adjuntos
+
+* [[https://raw.github.com/wiki/cdrfiuba/dostau/HCSR04.pdf]]
+* [[https://raw.github.com/wiki/cdrfiuba/dostau/m3pi-schematic.pdf]]
+* [[https://raw.github.com/wiki/cdrfiuba/dostau/ptn78020w.pdf]]
+* [[https://raw.github.com/wiki/cdrfiuba/dostau/txb0108.pdf]]
+
+## Primera prueba
+
+* [[https://raw.github.com/wiki/cdrfiuba/dostau/prueba1.jpg]]
+* [[https://raw.github.com/wiki/cdrfiuba/dostau/video_procesado.avi]]
